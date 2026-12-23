@@ -19,7 +19,10 @@ for _ in $(seq 1 60); do
   pgrep -f 'org.apache.iotdb.db.service.DataNode' >/dev/null || break
   sleep 1
 done
-cp "$JAR" "$IOTDB_HOME/ext/udf/"
+for old in "$IOTDB_HOME"/ext/udf/strand-[0-9]*.jar; do      # with two versions there, IoTDB may load the older one
+  [ "$old" -ef "$JAR" ] || rm -f "$old"
+done
+[ "$IOTDB_HOME/ext/udf/$(basename "$JAR")" -ef "$JAR" ] || cp "$JAR" "$IOTDB_HOME/ext/udf/"
 # jitcast uses the Vector API on the host
 OPTS="@$TORNADOVM_HOME/tornado-argfile --add-modules jdk.incubator.vector"
 [ -n "${JITCAST_MODELS:-}" ] && OPTS="$OPTS -Dstrand.jitcast.models=$JITCAST_MODELS"

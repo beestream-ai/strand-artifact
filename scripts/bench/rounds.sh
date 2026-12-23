@@ -12,6 +12,7 @@
 set -euo pipefail
 OUT=$1; N=${2:-5}; shift $(( $# >= 2 ? 2 : 1 ))
 PHASES=${*:-latency forecast baselines series concurrency ingest}
+mkdir -p "$OUT"; failed=0
 for i in $(seq 1 "$N"); do
   echo "round $i of $N: $PHASES ($(date))"
   for f in udf_timing.csv ainode_timing.csv; do
@@ -19,6 +20,6 @@ for i in $(seq 1 "$N"); do
     : > "$TIMING_DIR/$f"
   done
   if [ -n "${ROUND_HOOK:-}" ]; then bash "$ROUND_HOOK"; fi
-  bash "$(dirname "$0")/run-all.sh" "$OUT/r$i" $PHASES > "$OUT/r$i.log" 2>&1 || echo "round $i failed"
+  bash "$(dirname "$0")/run-all.sh" "$OUT/r$i" $PHASES > "$OUT/r$i.log" 2>&1 || { echo "round $i failed; see $OUT/r$i.log"; failed=1; }
 done
-echo "ROUNDS_DONE $(date)"
+echo "ROUNDS_DONE $(date)"; exit $failed
