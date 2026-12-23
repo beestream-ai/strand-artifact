@@ -1,0 +1,10 @@
+group,reference,name,rows,max_abs_diff,max_rel_diff,correlation,same_fraction
+fm_chronos2_512,jitcast:chronos2:512,ainode:chronos2:512,96/96,1.46849,1.26835,-0.03332645,0.000000
+fm_timestral5m_512,jitcast:timestral5m:512,ainode:timestral5m:512,96/96,5.96046e-07,5.88517e-07,1.00000000,0.208333
+fm_tirex2_512,jitcast:tirex2:512,ainode:tirex2:512,96/96,0.00356600,0.00343175,0.99999930,0.000000
+fm_chronos2_2048,jitcast:chronos2:2048,ainode:chronos2:2048,96/96,1.07649,1.00126,-0.03199051,0.000000
+fm_timestral5m_2048,jitcast:timestral5m:2048,ainode:timestral5m:2048,96/96,4.76837e-07,4.58146e-07,1.00000000,0.031250
+fm_tirex2_2048,jitcast:tirex2:2048,ainode:tirex2:2048,96/96,0.00254840,0.00245315,0.99999994,0.000000
+fm_chronos2_8192,jitcast:chronos2:8192,ainode:chronos2:8192,96/96,1.07323,1.00617,-0.03277553,0.000000
+fm_timestral5m_8192,jitcast:timestral5m:8192,ainode:timestral5m:8192,96/96,0.112144,0.0985485,0.99936435,0.000000
+fm_tirex2_8192,jitcast:tirex2:8192,ainode:tirex2:8192,96/96,0.00254840,0.00245315,0.99999994,0.000000

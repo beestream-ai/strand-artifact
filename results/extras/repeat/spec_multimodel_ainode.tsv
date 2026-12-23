@@ -1,0 +1,3 @@
+ainode:chronos2	mm	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos2', output_length => 96)
+ainode:sundial	mm	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'sundial', output_length => 96)
+ainode:timer_xl	mm	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'timer_xl', output_length => 96)

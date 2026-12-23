@@ -1,0 +1,10 @@
+variant,clients,compute_ms,gpu_util_pct
+same_algorithm,1,7.6875,6.0
+same_algorithm,4,23.828249999999997,9.0
+same_algorithm,16,37.9045,8.75
+strand_table,1,,4.0
+strand_table,4,,9.0
+strand_table,16,,40.5
+tsbad,1,28.05225,2.0
+tsbad,4,33.2945,6.0
+tsbad,16,35.08425,7.0

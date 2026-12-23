@@ -1,0 +1,2 @@
+table:matrixprofile:100000	anomaly_matrixprofile_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'matrixprofile')	5
+ainode-stumpy:matrixprofile:100000	anomaly_matrixprofile_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile, algorithm=stumpy)	2

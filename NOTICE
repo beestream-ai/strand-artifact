@@ -1,0 +1,10 @@
+Strand
+Copyright (c) 2026 Beestream Ltd
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It uses kshape-tornadovm (https://github.com/beehive-lab/kshape-tornadovm) and tsb-ad-tornadovm
+(https://github.com/beehive-lab/tsb-ad-tornadovm), both under the MIT License, Copyright (c) 2026 Beehive lab,
+and jitCast (https://github.com/beestream-ai/jitCast), under the Apache License 2.0, Copyright (c) 2026
+Beestream Ltd. tsb-ad-tornadovm reimplements algorithms of TSB-AD (https://github.com/TheDatumOrg/TSB-AD,
+Apache License 2.0).

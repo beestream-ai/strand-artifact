@@ -1,0 +1,24 @@
+WARNING: A restricted method in java.lang.foreign.MemorySegment has been called
+WARNING: java.lang.foreign.MemorySegment::reinterpret has been called by org.jline.terminal.impl.ffm.FfmTerminalProvider in an unnamed module (file:$IOTDB_HOME/lib/jline-3.30.17.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
++--------+------------+-------+--------+-------------+-----------+----------+----------+-------+---------------+------+-----------------------+----------+----------------+
+|RegionId|        Type| Status|Database|SeriesSlotNum|TimeSlotNum|DataNodeId|RpcAddress|RpcPort|InternalAddress|  Role|             CreateTime|TsFileSize|CompressionRatio|
++--------+------------+-------+--------+-------------+-----------+----------+----------+-------+---------------+------+-----------------------+----------+----------------+
+|       3|SchemaRegion|Running|  aieval|          121|          0|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-11-12T08:21:44.237|          |             NaN|
+|       4|  DataRegion|Running|  aieval|           31|         42|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-11-12T08:21:44.375|  45.75 MB|             2.9|
+|      10|  DataRegion|Running|  aieval|           31|         35|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-11-12T09:07:13.634|  16.90 MB|            3.59|
+|      17|  DataRegion|Running|  aieval|           30|         30|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-11-12T10:40:54.861| 518.23 KB|            2.37|
+|      18|  DataRegion|Running|  aieval|           29|         29|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-11-12T10:40:55.386|  23.46 MB|            1.87|
+|    6086|SchemaRegion|Running|   reg64|           67|          0|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-12-21T13:30:05.883|          |             NaN|
+|    6087|  DataRegion|Running|   reg64|           10|         10|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-12-21T13:30:06.042|   Unknown|             NaN|
+|    6089|  DataRegion|Running|   reg64|           10|         11|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-12-21T13:30:06.429|   Unknown|             NaN|
+|    6091|  DataRegion|Running|   reg64|            9|         11|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-12-21T13:30:07.112|   Unknown|             NaN|
+|    6093|  DataRegion|Running|   reg64|           10|         10|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-12-21T13:30:08.449|   Unknown|             NaN|
+|    6095|  DataRegion|Running|   reg64|            9|          9|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-12-21T13:30:08.578|   Unknown|             NaN|
+|    6097|  DataRegion|Running|   reg64|            9|          9|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-12-21T13:30:08.696|   Unknown|             NaN|
+|    6099|  DataRegion|Running|   reg64|           10|         10|         1| 127.0.0.1|   6667|      127.0.0.1|Leader|2026-12-21T13:30:08.803|   Unknown|             NaN|
++--------+------------+-------+--------+-------------+-----------+----------+----------+-------+---------------+------+-----------------------+----------+----------------+
+Total line number = 13
+It costs 0.054s

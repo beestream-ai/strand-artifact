@@ -1,0 +1,4 @@
+group,reference,name,rows,max_abs_diff,max_rel_diff,correlation,same_fraction
+series_fc_1,jitcast:chronos2:x1,ainode-builtin:chronos2:x1,96/96,7.15256e-07,5.21112e-07,1.00000000,0.177083
+series_fc_8,jitcast:chronos2:x8,ainode-builtin:chronos2:x8,768/768,0.0575818,0.0416348,0.99976306,0.033854
+series_fc_64,jitcast:chronos2:x64,ainode-builtin:chronos2:x64,6144/6144,0.515613,0.296509,0.99957759,0.014323

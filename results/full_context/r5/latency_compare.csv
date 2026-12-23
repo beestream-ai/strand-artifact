@@ -1,0 +1,13 @@
+group,reference,name,rows,max_abs_diff,max_rel_diff,correlation,same_fraction
+ctx_chronos2_2048,jitcast:chronos2:2048,ci-official:chronos2:2048,96/96,3.57628e-07,3.32638e-07,1.00000000,0.302083
+ctx_chronos2_2048,jitcast:chronos2:2048,ci-compiled:chronos2:2048,96/96,3.57628e-07,3.32638e-07,1.00000000,0.291667
+ctx_timestral5m_2048,jitcast:timestral5m:2048,ci-official:timestral5m:2048,96/96,4.76837e-07,4.58146e-07,1.00000000,0.031250
+ctx_timestral5m_2048,jitcast:timestral5m:2048,ci-compiled:timestral5m:2048,96/96,6.55651e-07,6.29951e-07,1.00000000,0.072917
+ctx_tirex2_2048,jitcast:tirex2:2048,ci-official:tirex2:2048,96/96,0.00254840,0.00245315,0.99999994,0.000000
+ctx_tirex2_2048,jitcast:tirex2:2048,ci-compiled:tirex2:2048,96/96,0.00312293,0.00300620,0.99999981,0.000000
+ctx_chronos2_8192,jitcast:chronos2:8192,ci-official:chronos2:8192,96/96,4.17233e-07,3.91161e-07,1.00000000,0.135417
+ctx_chronos2_8192,jitcast:chronos2:8192,ci-compiled:chronos2:8192,96/96,3.57628e-07,3.35281e-07,1.00000000,0.166667
+ctx_timestral5m_8192,jitcast:timestral5m:8192,ci-official:timestral5m:8192,96/96,5.36442e-07,4.71406e-07,1.00000000,0.125000
+ctx_timestral5m_8192,jitcast:timestral5m:8192,ci-compiled:timestral5m:8192,96/96,6.55651e-07,5.76163e-07,1.00000000,0.114583
+ctx_tirex2_8192,jitcast:tirex2:8192,ci-official:tirex2:8192,96/96,0.00254840,0.00245315,0.99999994,0.000000
+ctx_tirex2_8192,jitcast:tirex2:8192,ci-compiled:tirex2:8192,96/96,0.00312293,0.00300620,0.99999981,0.000000

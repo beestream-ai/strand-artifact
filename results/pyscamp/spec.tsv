@@ -1,0 +1,11 @@
+table:matrixprofile:1000	mp_1000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'matrixprofile')	5
+ainode:matrixprofile:1000	mp_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=matrixprofile)	5
+ainode-scamp-double:matrixprofile:1000	mp_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=matrixprofile, algorithm=scamp, precision=double)	5
+table:matrixprofile:10000	mp_10000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'matrixprofile')	5
+ainode:matrixprofile:10000	mp_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=matrixprofile)	5
+ainode-scamp-double:matrixprofile:10000	mp_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=matrixprofile, algorithm=scamp, precision=double)	5
+table:matrixprofile:100000	mp_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'matrixprofile')	5
+ainode:matrixprofile:100000	mp_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile)	5
+ainode-scamp-double:matrixprofile:100000	mp_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile, algorithm=scamp, precision=double)	5
+table:matrixprofile:1000000	mp_1000000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000000_0'), method => 'matrixprofile')	3
+ainode-scamp-double:matrixprofile:1000000	mp_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=matrixprofile, algorithm=scamp, precision=double)	3

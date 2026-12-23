@@ -1,0 +1,8 @@
+group,reference,name,rows,max_abs_diff,max_rel_diff,correlation,same_fraction
+mp_1000,table:matrixprofile:1000,ainode:matrixprofile:1000,1000/1000,1.16480e-07,2.14222e-08,1.00000000,0.000000
+mp_1000,table:matrixprofile:1000,ainode-scamp-double:matrixprofile:1000,1000/1000,1.77790e-06,3.26980e-07,1.00000000,0.000000
+mp_10000,table:matrixprofile:10000,ainode:matrixprofile:10000,10000/10000,4.34914e-06,6.21600e-07,1.00000000,0.000000
+mp_10000,table:matrixprofile:10000,ainode-scamp-double:matrixprofile:10000,10000/10000,2.04714e-06,2.92586e-07,1.00000000,0.000000
+mp_100000,table:matrixprofile:100000,ainode:matrixprofile:100000,100000/100000,2.94989e-05,5.43601e-06,1.00000000,0.000000
+mp_100000,table:matrixprofile:100000,ainode-scamp-double:matrixprofile:100000,100000/100000,2.70220e-05,4.97957e-06,1.00000000,0.000000
+mp_1000000,table:matrixprofile:1000000,ainode-scamp-double:matrixprofile:1000000,1000000/1000000,5.81584e-05,1.00457e-05,1.00000000,0.000000

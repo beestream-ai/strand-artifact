@@ -1,0 +1,2 @@
+fallback warnings in the DataNode log: 30
+DataNode alive after the test

@@ -1,0 +1,3 @@
+root.bench.n100000_0 100000 largest relative difference 0
+root.bench.n10000_0 10000 largest relative difference 0
+

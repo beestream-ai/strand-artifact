@@ -1,0 +1,7 @@
+query,queries,datanode_cpu_ms_per_query,ainode_cpu_ms_per_query
+table:sub_pca:10000,7252,24.288,0.050
+ainode-tornado:sub_pca:10000,2329,5.255,554.925
+table:sub_pca:100000,2522,68.918,0.139
+ainode-tornado:sub_pca:100000,1280,21.570,1004.188
+jitcast:chronos2:2048,5278,15.673,0.049
+ainode-builtin:chronos2:2048,1000,4.280,15.590

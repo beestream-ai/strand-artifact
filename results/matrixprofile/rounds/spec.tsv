@@ -1,0 +1,14 @@
+udtf:matrixprofile:100000	anomaly_matrixprofile_100000	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n100000_0	5
+table:matrixprofile:100000	anomaly_matrixprofile_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'matrixprofile')	5
+ainode:matrixprofile:100000	anomaly_matrixprofile_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile)	3
+ainode-tornado:matrixprofile:100000	anomaly_matrixprofile_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile, algorithm=tornado)	3
+ainode-scamp-double:matrixprofile:100000	anomaly_matrixprofile_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile, algorithm=scamp, precision=double)	3
+udtf:matrixprofile:1000000	anomaly_matrixprofile_1000000	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n1000000_0	3
+table:matrixprofile:1000000	anomaly_matrixprofile_1000000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000000_0'), method => 'matrixprofile')	5
+ainode:matrixprofile:1000000	anomaly_matrixprofile_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=matrixprofile)	3
+ainode-scamp-double:matrixprofile:1000000	anomaly_matrixprofile_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=matrixprofile, algorithm=scamp, precision=double)	3
+table:sub_knn:100000	sub_knn_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'sub_knn')	5
+ainode:sub_knn:100000	sub_knn_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=sub_knn)	3
+table:sub_pca:1000000	sub_pca_1000000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000000_0'), method => 'sub_pca')	5
+ainode:sub_pca:1000000	sub_pca_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=sub_pca)	3
+ainode-tornado:sub_pca:1000000	sub_pca_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=sub_pca, algorithm=tornado)	3

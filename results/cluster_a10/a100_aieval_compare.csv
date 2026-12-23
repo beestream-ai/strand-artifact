@@ -1,0 +1,6 @@
+group,reference,name,rows,max_abs_diff,max_rel_diff,correlation,same_fraction
+pca_10000,table:sub_pca:10000,ainode-tornado:sub_pca:10000,10000/10000,2.00000,4.59237e-07,1.00000000,0.184100
+pca_100000,table:sub_pca:100000,ainode-tornado:sub_pca:100000,100000/100000,3.00000,5.87452e-07,1.00000000,0.149390
+pca_1000000,table:sub_pca:1000000,ainode-tornado:sub_pca:1000000,1000000/1000000,3.50000,6.71286e-07,1.00000000,0.148816
+fc,jitcast:chronos2:2048,ainode-builtin:chronos2:2048,96/96,NaN,NaN,NaN,0.000000
+ser,jitcast:chronos2:x64,ainode-builtin:chronos2:x64,6144/6144,NaN,NaN,NaN,0.000000

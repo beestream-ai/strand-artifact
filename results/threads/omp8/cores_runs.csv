@@ -1,0 +1,4 @@
+query,threads,queries,errors,queries_per_s,p50_s,p95_s,wall_s,max_s
+strand_sub_pca,16,26782,0,1338.672,0.0118,0.0129,20.006,0.103
+ainode_tsbad,16,2285,0,113.609,0.1388,0.1661,20.113,0.211
+ainode_same,16,2177,0,108.175,0.1454,0.1634,20.125,0.195

@@ -1,0 +1,4 @@
+query,threads,queries,errors,queries_per_s,p50_s,p95_s,wall_s,max_s
+chronos-2,4,5176,0,258.701,0.0156,0.0163,20.008,0.076
+Timestral-5M,4,9512,0,475.498,0.0075,0.0127,20.004,0.252
+tirex2.safetensors,4,8176,0,408.625,0.0087,0.0158,20.009,0.476

@@ -1,0 +1,4 @@
+query,threads,datanode_cores,ainode_cores
+strand_sub_pca,16,24.90,0.02
+ainode_tsbad,16,0.55,11.29
+ainode_same,16,0.62,8.84

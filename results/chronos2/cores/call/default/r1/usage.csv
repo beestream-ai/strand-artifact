@@ -1,0 +1,7 @@
+query,threads,datanode_cores,ainode_cores,datanode_rss_mib,ainode_rss_mib
+jitcast_forecast_2048,1,1.95,0.52,12502,1768
+jitcast_forecast_2048,4,4.93,0.01,23403,1768
+jitcast_forecast_2048,16,5.17,0.01,33952,1768
+ainode_forecast_2048,1,0.17,0.64,34712,2304
+ainode_forecast_2048,4,0.28,0.77,37511,2311
+ainode_forecast_2048,16,0.52,1.15,43540,2339

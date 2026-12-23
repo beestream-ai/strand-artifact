@@ -1,0 +1,4 @@
+query,threads,queries,errors,queries_per_s,p50_s,p95_s,wall_s,max_s
+chronos2,4,1032,0,51.440,0.0796,0.0946,20.062,0.148
+sundial,4,8,0,0.357,11.1037,11.3426,22.421,11.343
+timer_xl,4,16,0,0.623,6.3451,6.7628,25.676,6.763

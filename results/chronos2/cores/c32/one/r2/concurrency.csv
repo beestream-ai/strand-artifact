@@ -1,0 +1,4 @@
+query,threads,queries,errors,queries_per_s,p50_s,p95_s,wall_s,max_s
+ainode_forecast_2048,1,282,0,14.071,0.0764,0.0771,20.041,0.122
+ainode_forecast_2048,4,1024,0,51.123,0.0794,0.0944,20.030,0.143
+ainode_forecast_2048,16,2178,0,108.382,0.1472,0.1541,20.096,0.187

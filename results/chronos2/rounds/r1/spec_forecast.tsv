@@ -1,0 +1,6 @@
+jitcast:chronos2:512	fm_chronos2_512	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'chronos-2', output_length => 96)
+ainode:chronos2:512	fm_chronos2_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'chronos2', output_length => 96)
+jitcast:chronos2:2048	fm_chronos2_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)
+ainode:chronos2:2048	fm_chronos2_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos2', output_length => 96)
+jitcast:chronos2:8192	fm_chronos2_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos-2', output_length => 96)
+ainode:chronos2:8192	fm_chronos2_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos2', output_length => 96)

@@ -1,0 +1,3 @@
+jitcast:chronos-2	mm	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)
+jitcast:Timestral-5M	mm	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)
+jitcast:tirex2.safetensors	mm	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => '$TIREX_MODEL', output_length => 96)

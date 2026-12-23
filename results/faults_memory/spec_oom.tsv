@@ -1,0 +1,14 @@
+oom_jitcast_c2:small	c2s	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2-small', output_length => 96)	1
+oom_jitcast_c2:base	c2b	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)	1
+!sleep 3500
+oom_jitcast_t209	t209	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-209M', output_length => 96)	1
+!sleep 3500
+oom_mp_1m	mp1m	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000000_0'), method => 'sub_pca')	1
+!sleep 3500
+oom_kshape_5m	ks5m	tree	select kshape_gpu(v, 'l'='256', 'k'='8') from root.bench.n5000000_0	1
+!sleep 3500
+after_oom_small	small	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'sub_pca')	1
+!fault *=jvm-oom
+jvm_oom	jvm	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'sub_pca')	1
+!nofault
+after_jvm_oom	after	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'sub_pca')	1

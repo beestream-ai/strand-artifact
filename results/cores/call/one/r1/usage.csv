@@ -1,0 +1,10 @@
+query,threads,datanode_cores,ainode_cores,datanode_rss_mib,ainode_rss_mib
+ainode_tsbad_10k,1,0.17,1.25,155924,2211
+ainode_tsbad_10k,4,0.49,3.20,155924,2251
+ainode_tsbad_10k,16,0.57,4.13,155924,2263
+ainode_tsbad_tornado_10k,1,0.41,0.70,155924,2347
+ainode_tsbad_tornado_10k,4,0.60,1.87,155924,2350
+ainode_tsbad_tornado_10k,16,0.61,2.00,155924,2351
+ainode_forecast_2048,1,0.08,0.63,155924,2881
+ainode_forecast_2048,4,0.21,0.77,155924,2873
+ainode_forecast_2048,16,0.47,1.16,155925,2898

@@ -1,0 +1,10 @@
+name,group,rep,seconds,rows,udf_stages,ainode_stages
+ainode-builtin:chronos2:x1,,1,0.072152,0,,
+ainode-builtin:chronos2:x64,,1,2.326092,0,,
+ainode-builtin:chronos2:x8,,1,0.304659,0,,
+jitcast:chronos2:x1,,1,0.010091,0,,
+jitcast:chronos2:x64,,1,0.253518,0,,
+jitcast:chronos2:x8,,1,0.03671175,0,,
+table:sub_pca:x1,,1,0.0138175,0,,
+table:sub_pca:x64,,1,0.15650925,0,,
+table:sub_pca:x8,,1,0.0347885,0,,

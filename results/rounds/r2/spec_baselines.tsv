@@ -1,0 +1,54 @@
+table:sub_pca:1000	bl_sub_pca_1000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'sub_pca')
+ainode:sub_pca:1000	bl_sub_pca_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=sub_pca)	5
+ainode-tornado:sub_pca:1000	bl_sub_pca_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=sub_pca, algorithm=tornado)	5
+table:matrixprofile:1000	bl_matrixprofile_1000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'matrixprofile')
+ainode:matrixprofile:1000	bl_matrixprofile_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=matrixprofile)	5
+ainode-tornado:matrixprofile:1000	bl_matrixprofile_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=matrixprofile, algorithm=tornado)	5
+ainode-stumpy:matrixprofile:1000	bl_matrixprofile_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=matrixprofile, algorithm=stumpy)	5
+table:sub_pca:10000	bl_sub_pca_10000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'sub_pca')
+ainode:sub_pca:10000	bl_sub_pca_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=sub_pca)	5
+ainode-tornado:sub_pca:10000	bl_sub_pca_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=sub_pca, algorithm=tornado)	5
+table:matrixprofile:10000	bl_matrixprofile_10000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'matrixprofile')
+ainode:matrixprofile:10000	bl_matrixprofile_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=matrixprofile)	5
+ainode-tornado:matrixprofile:10000	bl_matrixprofile_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=matrixprofile, algorithm=tornado)	5
+ainode-stumpy:matrixprofile:10000	bl_matrixprofile_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=matrixprofile, algorithm=stumpy)	5
+table:sub_pca:100000	bl_sub_pca_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'sub_pca')
+ainode:sub_pca:100000	bl_sub_pca_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=sub_pca)	3
+ainode-tornado:sub_pca:100000	bl_sub_pca_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=sub_pca, algorithm=tornado)	3
+table:matrixprofile:100000	bl_matrixprofile_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'matrixprofile')
+ainode:matrixprofile:100000	bl_matrixprofile_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile)	3
+ainode-tornado:matrixprofile:100000	bl_matrixprofile_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile, algorithm=tornado)	3
+ainode-stumpy:matrixprofile:100000	bl_matrixprofile_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile, algorithm=stumpy)	3
+table:sub_pca:1000000	bl_sub_pca_1000000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000000_0'), method => 'sub_pca')
+ainode:sub_pca:1000000	bl_sub_pca_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=sub_pca)	3
+ainode-tornado:sub_pca:1000000	bl_sub_pca_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=sub_pca, algorithm=tornado)	3
+table:matrixprofile:1000000	bl_matrixprofile_1000000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000000_0'), method => 'matrixprofile')	3
+ainode-stumpy:matrixprofile:1000000	bl_matrixprofile_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=matrixprofile, algorithm=stumpy)	2
+ainode:matrixprofile:1000000	bl_matrixprofile_1000000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000000_0", method=matrixprofile)	3
+jitcast:chronos2:512	blf_chronos2_512	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'chronos-2', output_length => 96)
+ainode-eager:chronos2:512	blf_chronos2_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'chronos2_official', output_length => 96)
+ainode-compiled:chronos2:512	blf_chronos2_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'chronos2_compiled', output_length => 96)	7
+jitcast:timestral5m:512	blf_timestral5m_512	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'Timestral-5M', output_length => 96)
+ainode-eager:timestral5m:512	blf_timestral5m_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'timestral_official', output_length => 96)
+ainode-compiled:timestral5m:512	blf_timestral5m_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'timestral_compiled', output_length => 96)	7
+jitcast:tirex2:512	blf_tirex2_512	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => '$TIREX_MODEL', output_length => 96)
+ainode-eager:tirex2:512	blf_tirex2_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'tirex2_official', output_length => 96)
+ainode-compiled:tirex2:512	blf_tirex2_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'tirex2_compiled', output_length => 96)	7
+jitcast:chronos2:2048	blf_chronos2_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)
+ainode-eager:chronos2:2048	blf_chronos2_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos2_official', output_length => 96)
+ainode-compiled:chronos2:2048	blf_chronos2_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos2_compiled', output_length => 96)	7
+jitcast:timestral5m:2048	blf_timestral5m_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)
+ainode-eager:timestral5m:2048	blf_timestral5m_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'timestral_official', output_length => 96)
+ainode-compiled:timestral5m:2048	blf_timestral5m_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'timestral_compiled', output_length => 96)	7
+jitcast:tirex2:2048	blf_tirex2_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => '$TIREX_MODEL', output_length => 96)
+ainode-eager:tirex2:2048	blf_tirex2_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'tirex2_official', output_length => 96)
+ainode-compiled:tirex2:2048	blf_tirex2_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'tirex2_compiled', output_length => 96)	7
+jitcast:chronos2:8192	blf_chronos2_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos-2', output_length => 96)
+ainode-eager:chronos2:8192	blf_chronos2_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos2_official', output_length => 96)
+ainode-compiled:chronos2:8192	blf_chronos2_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos2_compiled', output_length => 96)	7
+jitcast:timestral5m:8192	blf_timestral5m_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'Timestral-5M', output_length => 96)
+ainode-eager:timestral5m:8192	blf_timestral5m_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'timestral_official', output_length => 96)
+ainode-compiled:timestral5m:8192	blf_timestral5m_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'timestral_compiled', output_length => 96)	7
+jitcast:tirex2:8192	blf_tirex2_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => '$TIREX_MODEL', output_length => 96)
+ainode-eager:tirex2:8192	blf_tirex2_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'tirex2_official', output_length => 96)
+ainode-compiled:tirex2:8192	blf_tirex2_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'tirex2_compiled', output_length => 96)	7

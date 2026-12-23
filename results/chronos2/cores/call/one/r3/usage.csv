@@ -1,0 +1,4 @@
+query,threads,datanode_cores,ainode_cores,datanode_rss_mib,ainode_rss_mib
+ainode_forecast_2048,1,0.09,0.62,133754,2364
+ainode_forecast_2048,4,0.22,0.77,136630,2364
+ainode_forecast_2048,16,0.48,1.15,142702,2364

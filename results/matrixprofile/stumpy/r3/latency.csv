@@ -1,0 +1,8 @@
+name,group,rep,seconds,rows,udf_stages,ainode_stages
+table:matrixprofile:100000,anomaly_matrixprofile_100000,0,0.181123,100000,"1798019703288 anomaly_gpu_table:matrixprofile 100000 read=6.684;window=6.015;lock=0.031;setup=7.409;score=60.206;emit=1.391",""
+table:matrixprofile:100000,anomaly_matrixprofile_100000,1,0.109166,100000,"1798019703669 anomaly_gpu_table:matrixprofile 100000 read=6.555;window=5.978;lock=0.029;setup=6.809;score=60.114;emit=1.378",""
+table:matrixprofile:100000,anomaly_matrixprofile_100000,2,0.107679,100000,"1798019703981 anomaly_gpu_table:matrixprofile 100000 read=7.127;window=6.062;lock=0.038;setup=6.361;score=61.050;emit=1.530",""
+table:matrixprofile:100000,anomaly_matrixprofile_100000,3,0.104032,100000,"1798019704289 anomaly_gpu_table:matrixprofile 100000 read=7.180;window=5.999;lock=0.049;setup=6.621;score=59.520;emit=1.328",""
+table:matrixprofile:100000,anomaly_matrixprofile_100000,4,0.103135,100000,"1798019704594 anomaly_gpu_table:matrixprofile 100000 read=6.692;window=6.009;lock=0.031;setup=3.781;score=60.412;emit=1.461",""
+ainode-stumpy:matrixprofile:100000,anomaly_matrixprofile_100000,0,15.679513,100000,"","1798019720466 tsbad_gpu:matrixprofile:stumpy 100000 prepare=2.704;compute=15635.353;output=0.048|1798019720467 rpc:inference:tsbad_gpu 100000 deserialize=2.281;pipeline_load=1.069;serialize=0.730;infer=15638.763;total=15642.842"
+ainode-stumpy:matrixprofile:100000,anomaly_matrixprofile_100000,1,15.608903,100000,"","1798019736295 tsbad_gpu:matrixprofile:stumpy 100000 prepare=2.824;compute=15569.626;output=0.046|1798019736296 rpc:inference:tsbad_gpu 100000 deserialize=2.570;pipeline_load=1.052;serialize=0.248;infer=15573.232;total=15577.102"

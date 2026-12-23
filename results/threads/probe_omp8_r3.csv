@@ -1,0 +1,10 @@
+mode,workers,requests_per_s,median_ms
+threads,1,139.3,7.18
+threads,4,154.3,25.99
+threads,16,135.6,118.26
+threads+streams,1,132.2,7.57
+threads+streams,4,153.2,26.16
+threads+streams,16,137.8,116.71
+processes,1,138.0,7.24
+processes,4,394.5,10.16
+processes,16,674.5,26.40

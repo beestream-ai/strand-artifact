@@ -1,0 +1,7 @@
+group,reference,name,rows,max_abs_diff,max_rel_diff,correlation,same_fraction
+forecast_512,jitcast:chronos2:512,ainode-builtin:chronos2:512,96/96,5.96046e-07,5.14813e-07,1.00000000,0.229167
+forecast_512,jitcast:chronos2:512,ainode-official:chronos2:512,96/96,5.96046e-07,5.14813e-07,1.00000000,0.229167
+forecast_2048,jitcast:chronos2:2048,ainode-builtin:chronos2:2048,96/96,3.57628e-07,3.32638e-07,1.00000000,0.302083
+forecast_2048,jitcast:chronos2:2048,ainode-official:chronos2:2048,96/96,3.57628e-07,3.32638e-07,1.00000000,0.302083
+forecast_8192,jitcast:chronos2:8192,ainode-builtin:chronos2:8192,96/96,0.0103454,0.00969896,0.99999145,0.000000
+forecast_8192,jitcast:chronos2:8192,ainode-official:chronos2:8192,96/96,0.0103454,0.00969896,0.99999145,0.000000

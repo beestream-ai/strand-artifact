@@ -1,0 +1,16 @@
+query,threads,datanode_cores,ainode_cores,datanode_rss_mib,ainode_rss_mib
+anomaly_gpu_table_10k,1,1.18,0.01,14962,2896
+anomaly_gpu_table_10k,4,3.93,0.02,14963,2896
+anomaly_gpu_table_10k,16,7.40,0.01,14964,2896
+ainode_tsbad_10k,1,0.09,7.65,14964,2897
+ainode_tsbad_10k,4,0.12,7.63,14964,2924
+ainode_tsbad_10k,16,0.13,7.66,14964,2923
+ainode_tsbad_tornado_10k,1,0.22,7.51,14964,2924
+ainode_tsbad_tornado_10k,4,0.28,7.48,14964,2900
+ainode_tsbad_tornado_10k,16,0.27,7.49,14964,2894
+jitcast_forecast_2048,1,1.01,0.02,14964,2894
+jitcast_forecast_2048,4,3.77,0.01,14964,2894
+jitcast_forecast_2048,16,4.41,0.01,14964,2894
+ainode_forecast_2048,1,0.07,0.63,14965,2893
+ainode_forecast_2048,4,0.18,0.75,14965,2894
+ainode_forecast_2048,16,0.29,0.94,14965,2895

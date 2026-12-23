@@ -1,0 +1,18 @@
+jitcast:chronos2:2048	ctx_chronos2_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)	7
+ci-official:chronos2:2048	ctx_chronos2_2048	tree	call inference(chronos2_official, "select v from root.bench.n10000_0 where time >= 1700007952000", outputLength=96)	7
+ci-compiled:chronos2:2048	ctx_chronos2_2048	tree	call inference(chronos2_compiled, "select v from root.bench.n10000_0 where time >= 1700007952000", outputLength=96)	7
+jitcast:timestral5m:2048	ctx_timestral5m_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)	7
+ci-official:timestral5m:2048	ctx_timestral5m_2048	tree	call inference(timestral_official, "select v from root.bench.n10000_0 where time >= 1700007952000", outputLength=96)	7
+ci-compiled:timestral5m:2048	ctx_timestral5m_2048	tree	call inference(timestral_compiled, "select v from root.bench.n10000_0 where time >= 1700007952000", outputLength=96)	7
+jitcast:tirex2:2048	ctx_tirex2_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => '$TIREX_MODEL', output_length => 96)	7
+ci-official:tirex2:2048	ctx_tirex2_2048	tree	call inference(tirex2_official, "select v from root.bench.n10000_0 where time >= 1700007952000", outputLength=96)	7
+ci-compiled:tirex2:2048	ctx_tirex2_2048	tree	call inference(tirex2_compiled, "select v from root.bench.n10000_0 where time >= 1700007952000", outputLength=96)	7
+jitcast:chronos2:8192	ctx_chronos2_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos-2', output_length => 96)	7
+ci-official:chronos2:8192	ctx_chronos2_8192	tree	call inference(chronos2_official, "select v from root.bench.n10000_0 where time >= 1700001808000", outputLength=96)	7
+ci-compiled:chronos2:8192	ctx_chronos2_8192	tree	call inference(chronos2_compiled, "select v from root.bench.n10000_0 where time >= 1700001808000", outputLength=96)	7
+jitcast:timestral5m:8192	ctx_timestral5m_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'Timestral-5M', output_length => 96)	7
+ci-official:timestral5m:8192	ctx_timestral5m_8192	tree	call inference(timestral_official, "select v from root.bench.n10000_0 where time >= 1700001808000", outputLength=96)	7
+ci-compiled:timestral5m:8192	ctx_timestral5m_8192	tree	call inference(timestral_compiled, "select v from root.bench.n10000_0 where time >= 1700001808000", outputLength=96)	7
+jitcast:tirex2:8192	ctx_tirex2_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => '$TIREX_MODEL', output_length => 96)	7
+ci-official:tirex2:8192	ctx_tirex2_8192	tree	call inference(tirex2_official, "select v from root.bench.n10000_0 where time >= 1700001808000", outputLength=96)	7
+ci-compiled:tirex2:8192	ctx_tirex2_8192	tree	call inference(tirex2_compiled, "select v from root.bench.n10000_0 where time >= 1700001808000", outputLength=96)	7

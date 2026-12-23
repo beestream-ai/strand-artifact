@@ -1,0 +1,9 @@
+name,group,rep,seconds,rows,udf_stages,ainode_stages
+oom_jitcast_c2:small,c2s,0,2.251876,96,"",""
+oom_jitcast_c2:base,c2b,0,2.699608,96,"",""
+oom_jitcast_t209,t209,0,7.699734,96,"",""
+oom_mp_1m,mp1m,0,1.421890,1000000,"",""
+oom_kshape_5m,ks5m,0,22.169919,19531,"",""
+after_oom_small,small,0,0.053433,1000,"",""
+jvm_oom,jvm,0,NaN,0,"error: 301: injected: Java heap space",
+after_jvm_oom,after,0,0.028619,1000,"",""

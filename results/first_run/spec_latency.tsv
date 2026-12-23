@@ -1,0 +1,51 @@
+udtf:sub_pca:1000	anomaly_sub_pca_1000	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n1000_0
+table:sub_pca:1000	anomaly_sub_pca_1000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'sub_pca')
+ainode:sub_pca:1000	anomaly_sub_pca_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=sub_pca)	5
+udtf:matrixprofile:1000	anomaly_matrixprofile_1000	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n1000_0
+table:matrixprofile:1000	anomaly_matrixprofile_1000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'matrixprofile')
+ainode:matrixprofile:1000	anomaly_matrixprofile_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=matrixprofile)	5
+udtf:sub_pca:10000	anomaly_sub_pca_10000	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n10000_0
+table:sub_pca:10000	anomaly_sub_pca_10000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'sub_pca')
+ainode:sub_pca:10000	anomaly_sub_pca_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=sub_pca)	5
+udtf:matrixprofile:10000	anomaly_matrixprofile_10000	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n10000_0
+table:matrixprofile:10000	anomaly_matrixprofile_10000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'matrixprofile')
+ainode:matrixprofile:10000	anomaly_matrixprofile_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=matrixprofile)	5
+udtf:sub_pca:100000	anomaly_sub_pca_100000	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n100000_0
+table:sub_pca:100000	anomaly_sub_pca_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'sub_pca')
+ainode:sub_pca:100000	anomaly_sub_pca_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=sub_pca)	3
+udtf:matrixprofile:100000	anomaly_matrixprofile_100000	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n100000_0
+table:matrixprofile:100000	anomaly_matrixprofile_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'matrixprofile')
+ainode:matrixprofile:100000	anomaly_matrixprofile_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=matrixprofile)	3
+udtf:sub_pca:1000000	anomaly_sub_pca_1000000	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n1000000_0
+table:sub_pca:1000000	anomaly_sub_pca_1000000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000000_0'), method => 'sub_pca')
+udtf:matrixprofile:1000000	anomaly_matrixprofile_1000000	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n1000000_0
+table:matrixprofile:1000000	anomaly_matrixprofile_1000000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000000_0'), method => 'matrixprofile')
+udtf:sub_knn:1000	anomaly_sub_knn_1000	tree	select anomaly_gpu(v, 'method'='sub_knn') from root.bench.n1000_0
+table:sub_knn:1000	anomaly_sub_knn_1000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n1000_0'), method => 'sub_knn')
+ainode:sub_knn:1000	anomaly_sub_knn_1000	tree	call inference(tsbad_gpu, "select v from root.bench.n1000_0", method=sub_knn)	5
+udtf:sub_knn:10000	anomaly_sub_knn_10000	tree	select anomaly_gpu(v, 'method'='sub_knn') from root.bench.n10000_0
+table:sub_knn:10000	anomaly_sub_knn_10000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'sub_knn')
+ainode:sub_knn:10000	anomaly_sub_knn_10000	tree	call inference(tsbad_gpu, "select v from root.bench.n10000_0", method=sub_knn)	5
+udtf:sub_knn:100000	anomaly_sub_knn_100000	tree	select anomaly_gpu(v, 'method'='sub_knn') from root.bench.n100000_0
+table:sub_knn:100000	anomaly_sub_knn_100000	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n100000_0'), method => 'sub_knn')
+ainode:sub_knn:100000	anomaly_sub_knn_100000	tree	call inference(tsbad_gpu, "select v from root.bench.n100000_0", method=sub_knn)	3
+udtf:kshape:m1000_l128	kshape_m1000_l128	tree	select kshape_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128
+udtf:kshape:m3000_l256	kshape_m3000_l256	tree	select kshape_gpu(s, 'l'='256', 'k'='8') from root.ksval.m3000_l256
+udtf:kshape:m1500_l512	kshape_m1500_l512	tree	select kshape_gpu(s, 'l'='512', 'k'='6') from root.ksval.m1500_l512
+udtf:kshape:m800_l1024	kshape_m800_l1024	tree	select kshape_gpu(s, 'l'='1024', 'k'='6') from root.ksval.m800_l1024
+udtf:kshape:n1000000	kshape_n1000000	tree	select kshape_gpu(v, 'l'='256', 'k'='8') from root.bench.n1000000_0	3
+udtf:cluster:n1000000	cluster_n1000000	tree	select cluster_gpu(v, 'l'='256', 'k'='8') from root.bench.n1000000_0	3
+udtf:kshape:n5000000	kshape_n5000000	tree	select kshape_gpu(v, 'l'='256', 'k'='8') from root.bench.n5000000_0	3
+udtf:cluster:n5000000	cluster_n5000000	tree	select cluster_gpu(v, 'l'='256', 'k'='8') from root.bench.n5000000_0	3
+jitcast:chronos2:512	forecast_512	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'chronos-2', output_length => 96)
+ainode-builtin:chronos2:512	forecast_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'chronos2', output_length => 96)
+ainode-official:chronos2:512	forecast_512	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'chronos2_official', output_length => 96)
+jitcast:timestral5m:512	forecast_t_512	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700009488000), model_id => 'Timestral-5M', output_length => 96)
+jitcast:chronos2:2048	forecast_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)
+ainode-builtin:chronos2:2048	forecast_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos2', output_length => 96)
+ainode-official:chronos2:2048	forecast_2048	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos2_official', output_length => 96)
+jitcast:timestral5m:2048	forecast_t_2048	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)
+jitcast:chronos2:8192	forecast_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos-2', output_length => 96)
+ainode-builtin:chronos2:8192	forecast_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos2', output_length => 96)
+ainode-official:chronos2:8192	forecast_8192	table	SELECT * FROM forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'chronos2_official', output_length => 96)
+jitcast:timestral5m:8192	forecast_t_8192	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700001808000), model_id => 'Timestral-5M', output_length => 96)

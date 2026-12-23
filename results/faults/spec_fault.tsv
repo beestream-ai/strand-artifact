@@ -1,0 +1,151 @@
+!nofault
+!sleep 3500
+udtf_sub_pca:device	udtf_sub_pca	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:sub_pca=oom
+udtf_sub_pca:oom	udtf_sub_pca	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:sub_pca=error
+udtf_sub_pca:error	udtf_sub_pca	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:sub_pca=linkage
+udtf_sub_pca:linkage	udtf_sub_pca	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n10000_0	1
+!nofault
+!sleep 3500
+udtf_sub_pca:device-again	udtf_sub_pca	tree	select anomaly_gpu(v, 'method'='sub_pca') from root.bench.n10000_0	1
+!nofault
+!sleep 3500
+udtf_sub_knn:device	udtf_sub_knn	tree	select anomaly_gpu(v, 'method'='sub_knn') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:sub_knn=oom
+udtf_sub_knn:oom	udtf_sub_knn	tree	select anomaly_gpu(v, 'method'='sub_knn') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:sub_knn=error
+udtf_sub_knn:error	udtf_sub_knn	tree	select anomaly_gpu(v, 'method'='sub_knn') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:sub_knn=linkage
+udtf_sub_knn:linkage	udtf_sub_knn	tree	select anomaly_gpu(v, 'method'='sub_knn') from root.bench.n10000_0	1
+!nofault
+!sleep 3500
+udtf_sub_knn:device-again	udtf_sub_knn	tree	select anomaly_gpu(v, 'method'='sub_knn') from root.bench.n10000_0	1
+!nofault
+!sleep 3500
+udtf_kmeansad_u:device	udtf_kmeansad_u	tree	select anomaly_gpu(v, 'method'='kmeansad_u') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:kmeansad_u=oom
+udtf_kmeansad_u:oom	udtf_kmeansad_u	tree	select anomaly_gpu(v, 'method'='kmeansad_u') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:kmeansad_u=error
+udtf_kmeansad_u:error	udtf_kmeansad_u	tree	select anomaly_gpu(v, 'method'='kmeansad_u') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:kmeansad_u=linkage
+udtf_kmeansad_u:linkage	udtf_kmeansad_u	tree	select anomaly_gpu(v, 'method'='kmeansad_u') from root.bench.n10000_0	1
+!nofault
+!sleep 3500
+udtf_kmeansad_u:device-again	udtf_kmeansad_u	tree	select anomaly_gpu(v, 'method'='kmeansad_u') from root.bench.n10000_0	1
+!nofault
+!sleep 3500
+udtf_matrixprofile:device	udtf_matrixprofile	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:matrixprofile=oom
+udtf_matrixprofile:oom	udtf_matrixprofile	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:matrixprofile=error
+udtf_matrixprofile:error	udtf_matrixprofile	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n10000_0	1
+!sleep 3500
+!fault anomaly_gpu:matrixprofile=linkage
+udtf_matrixprofile:linkage	udtf_matrixprofile	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n10000_0	1
+!nofault
+!sleep 3500
+udtf_matrixprofile:device-again	udtf_matrixprofile	tree	select anomaly_gpu(v, 'method'='matrixprofile') from root.bench.n10000_0	1
+!nofault
+!sleep 3500
+table_sub_pca:device	table_sub_pca	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'sub_pca')	1
+!sleep 3500
+!fault anomaly_gpu:sub_pca=oom
+table_sub_pca:oom	table_sub_pca	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'sub_pca')	1
+!sleep 3500
+!fault anomaly_gpu:sub_pca=error
+table_sub_pca:error	table_sub_pca	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'sub_pca')	1
+!sleep 3500
+!fault anomaly_gpu:sub_pca=linkage
+table_sub_pca:linkage	table_sub_pca	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'sub_pca')	1
+!nofault
+!sleep 3500
+table_sub_pca:device-again	table_sub_pca	table	SELECT * FROM anomaly_gpu(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0'), method => 'sub_pca')	1
+!nofault
+!sleep 3500
+vus:device	vus	tree	select vus_gpu(s_sub_pca, label, v, 'output'='both') from root.tsbad.f1	1
+!sleep 3500
+!fault vus_gpu=oom
+vus:oom	vus	tree	select vus_gpu(s_sub_pca, label, v, 'output'='both') from root.tsbad.f1	1
+!sleep 3500
+!fault vus_gpu=error
+vus:error	vus	tree	select vus_gpu(s_sub_pca, label, v, 'output'='both') from root.tsbad.f1	1
+!sleep 3500
+!fault vus_gpu=linkage
+vus:linkage	vus	tree	select vus_gpu(s_sub_pca, label, v, 'output'='both') from root.tsbad.f1	1
+!nofault
+!sleep 3500
+vus:device-again	vus	tree	select vus_gpu(s_sub_pca, label, v, 'output'='both') from root.tsbad.f1	1
+!nofault
+!sleep 3500
+kshape:device	kshape	tree	select kshape_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!sleep 3500
+!fault kshape_gpu=oom
+kshape:oom	kshape	tree	select kshape_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!sleep 3500
+!fault kshape_gpu=error
+kshape:error	kshape	tree	select kshape_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!sleep 3500
+!fault kshape_gpu=linkage
+kshape:linkage	kshape	tree	select kshape_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!nofault
+!sleep 3500
+kshape:device-again	kshape	tree	select kshape_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!nofault
+!sleep 3500
+cluster:device	cluster	tree	select cluster_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!sleep 3500
+!fault cluster_gpu=oom
+cluster:oom	cluster	tree	select cluster_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!sleep 3500
+!fault cluster_gpu=error
+cluster:error	cluster	tree	select cluster_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!sleep 3500
+!fault cluster_gpu=linkage
+cluster:linkage	cluster	tree	select cluster_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!nofault
+!sleep 3500
+cluster:device-again	cluster	tree	select cluster_gpu(s, 'l'='128', 'k'='4') from root.ksval.m1000_l128	1
+!nofault
+!sleep 3500
+jitcast_chronos2:device	jitcast_chronos2	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)	1
+!sleep 3500
+!fault jitcast_forecast=oom
+jitcast_chronos2:oom	jitcast_chronos2	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)	1
+!sleep 3500
+!fault jitcast_forecast=error
+jitcast_chronos2:error	jitcast_chronos2	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)	1
+!sleep 3500
+!fault jitcast_forecast=linkage
+jitcast_chronos2:linkage	jitcast_chronos2	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)	1
+!nofault
+!sleep 3500
+jitcast_chronos2:device-again	jitcast_chronos2	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'chronos-2', output_length => 96)	1
+!nofault
+!sleep 3500
+jitcast_timestral:device	jitcast_timestral	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)	1
+!sleep 3500
+!fault jitcast_forecast=oom
+jitcast_timestral:oom	jitcast_timestral	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)	1
+!sleep 3500
+!fault jitcast_forecast=error
+jitcast_timestral:error	jitcast_timestral	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)	1
+!sleep 3500
+!fault jitcast_forecast=linkage
+jitcast_timestral:linkage	jitcast_timestral	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)	1
+!nofault
+!sleep 3500
+jitcast_timestral:device-again	jitcast_timestral	table	SELECT * FROM jitcast_forecast(targets => (SELECT time, v FROM bench WHERE device = 'n10000_0' AND time >= 1700007952000), model_id => 'Timestral-5M', output_length => 96)	1
+!nofault
