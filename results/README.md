@@ -4,7 +4,8 @@ One folder per experiment. `r1` to `r5` are the rounds; the first, on a freshly 
 median. In the query files (`latency.csv`, `baselines.csv` and similar), a line is one run of a query: `name` is
 `path:workload:points`, `rep` counts the runs (0 is not used), `seconds` is the time the client saw, and the last two
 columns are the stages that Strand and AINode timed. `spec*.tsv` holds the SQL of every query. Host names and user
-directories are replaced by placeholders such as `host-a100` and `$HOME`.
+directories are replaced by placeholders such as `host-a100` and `$HOME`. All runs used Apache IoTDB 2.0.13-SNAPSHOT and
+TornadoVM 8.2.0.
 
 | Path name | What answers |
 |---|---|
@@ -29,9 +30,15 @@ directories are replaced by placeholders such as `host-a100` and `$HOME`.
 | `iotbench` | analytics next to IoT-Benchmark |
 | `gil_free`, `mps`, `threads`, `one_slot`, `queue_order` | why AINode stops scaling; one device slot; IoTDB's queue order |
 | `extras` | several models on one GPU, CPU time per query, a composed query |
-| `faults`, `faults_memory`, `pooled` | injected device failures, a full GPU, pooled plans against the CPU path |
-| `accuracy` | anomaly scores and forecasts against the reference implementations |
-| `first_run`, `first_compile` | the first queries after a start |
+| `faults`, `faults_memory` | injected device failures, a full GPU |
+| `accuracy` | the anomaly scores on TSB-AD-U against TSB-AD's CPU detectors |
+
+**First queries after a start.** Round `r1` of `rounds` and of `chronos2/rounds` follows a restart of IoTDB and AINode, so its
+runs with `rep` 0 are the cold starts, and in `rounds/r1/baselines.csv` the first compilation of each input shape.
+
+**Agreement of the results.** The `*_compare.csv` files next to the timings compare the answers of the paths to the same
+query. The paper's forecast comparison uses `full_context`, and `chronos2/rounds` for AINode's built-in model.
+`matrixprofile/concurrent_check.txt` compares four clients at once with one.
 
 The rate of Strand's Chronos-2 forecasts at 16 clients depends on what ran before. In `cores`, which the paper reports, each
 run follows queries that hardly use the GPU, and it reaches about 316 queries/s. In `chronos2/cores`, only forecasts ran,

@@ -64,14 +64,14 @@ commit that is installed. Each step of `setup.sh` can be repeated, and skips wha
 | Step | Installs |
 |---|---|
 | `strand` | TornadoVM 8.2.0, and the compiled Strand from this repository (`strand-0.1.1.tar.gz`) |
-| `iotdb` | Apache IoTDB, built from its [`research/strand`](https://github.com/apache/iotdb/tree/research/strand) branch |
+| `iotdb` | Apache IoTDB 2.0.13-SNAPSHOT, built from its [`research/strand`](https://github.com/apache/iotdb/tree/research/strand) branch |
 | `ainode` | AINode from the same sources, in its own Python environment with PyTorch |
 | `models` | the checkpoints of Chronos-2, Timestral-5M and TiRex-2, and their authors' inference code |
 
 `research/strand` holds the two changes to AINode that the paper's measurements include: the faster conversion of results
 ([apache/iotdb#19251](https://github.com/apache/iotdb/pull/19251)) and the fix that keeps the weights of the built-in
-Chronos-2 ([apache/iotdb#19769](https://github.com/apache/iotdb/pull/19769)). The paper ran an earlier commit of IoTDB
-with the same two changes applied.
+Chronos-2 ([apache/iotdb#19769](https://github.com/apache/iotdb/pull/19769)). The paper ran an earlier commit of
+2.0.13-SNAPSHOT (`db92a3f`) with the same two changes applied, and every run of IoTDB in `results/` used that version.
 
 The checkpoints come from their authors under their own licences. Timestral's excludes companies above a revenue threshold;
 read it before you download the model.

@@ -15,11 +15,11 @@ tsb-ad-tornadovm reimplements algorithms of [TSB-AD](https://github.com/TheDatum
 
 The following are needed at run time but are **not** included; obtain them from their providers:
 
-* [Apache IoTDB](https://iotdb.apache.org) 2.0.11 (Apache License 2.0), including its `library-udf` release for
-  the CPU fallback of `cluster_gpu`.
+* [Apache IoTDB](https://iotdb.apache.org) 2.0.13-SNAPSHOT (Apache License 2.0), including its `library-udf` for the
+  CPU fallback of `cluster_gpu`. `setup.sh` builds both from source.
 * [TornadoVM](https://github.com/beehive-lab/TornadoVM) 8.2.0, under its own licence (see its repository).
 * A JDK 22 or newer.
 * Model checkpoints for `jitcast_forecast`, under their authors' terms: Amazon's Chronos-2 (Apache License 2.0),
   Mistral AI's Timestral (a Modified MIT licence with a revenue condition) and NX-AI's TiRex-2 (NX-AI's own
   licence).
-* For the benchmark comparison: IoTDB's AINode 2.0.11, PyTorch, and the reference engines it runs.
+* For the benchmark comparison: IoTDB's AINode 2.0.13-SNAPSHOT, PyTorch, and the reference engines it runs.
