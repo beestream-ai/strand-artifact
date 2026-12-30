@@ -1,6 +1,6 @@
 # Third-party notices
 
-`lib/strand-0.1.0.jar` bundles the compiled classes of the following open-source libraries. Each stays under
+`lib/strand-0.1.1.jar` bundles the compiled classes of the following open-source libraries. Each stays under
 its own licence, whose full text is in `licenses/`. Strand itself is under the Apache License 2.0 (`LICENSE`).
 
 | Component | Version | Classes in the jar | Licence | Licence text |
